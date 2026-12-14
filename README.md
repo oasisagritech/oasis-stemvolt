@@ -96,6 +96,9 @@ The first draft took one conversion every 20 ms, so 50 Hz mains pickup left by t
 2. Zimmermann MR, Maischak H, Mithöfer A, Boland W, Felle HH (2009). System Potentials, a Novel Electrical Long-Distance Apoplastic Signal in Plants, Induced by Wounding. *Plant Physiology*. https://doi.org/10.1104/pp.108.133884
 3. Chatterjee SK, Das S, Maharatna K, Masi E, Santopolo L, Mancuso S, Vitaletti A (2015). Exploring strategies for classification of external stimuli using statistical features of the plant electrical response. *Journal of The Royal Society Interface*. https://doi.org/10.1098/rsif.2014.1225
 
+## Cite
+Haddad H. (2026). StemVolt v0.1.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25200723
+
 ## License
 
 Software: MIT (`LICENSE`). Hardware design: CERN-OHL-P-2.0 (`LICENSE-HARDWARE.txt`). Documentation and data: CC BY 4.0 (`LICENSE-DOCS.txt`).
