@@ -2,7 +2,7 @@
 cff-version: 1.2.0
 message: If you use this work, please cite it as below.
 type: software
-title: 'Phytosense: stem-to-soil bio-potential logging with a weather reference, concept design'
+title: 'StemVolt: stem-to-soil bio-potential logging with a weather reference, concept design'
 abstract: 'Two surface electrodes, an instrumentation amplifier and a 24-bit converter record the voltage
   between a stem and the soil beside barometric pressure and light, with a parts list, starter firmware
   and a protocol that tests the plant signal against pressure alone. Concept: nothing has been built or
@@ -14,8 +14,8 @@ authors:
   orcid: https://orcid.org/0009-0006-3958-1190
 version: 0.1.0
 license: MIT
-repository-code: https://github.com/oasisagritech/oasis-phytosense
-url: https://oasisagritech.org/products/phytosense/
+repository-code: https://github.com/oasisagritech/oasis-stemvolt
+url: https://oasisagritech.org/products/stemvolt/
 keywords:
 - plant-electrophysiology
 - bio-potential

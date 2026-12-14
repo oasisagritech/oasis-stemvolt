@@ -1,4 +1,4 @@
-# Phytosense · Stem Bio-Potential Node with Weather Reference
+# StemVolt · Stem Bio-Potential Node with Weather Reference
 
 Crops & Water · Plant Bio-Signals & Physiology · Concept
 
@@ -6,7 +6,7 @@ Stage: Concept (TRL 2). Literature basis, parts list and test protocol published
 
 Two electrodes record voltage between a stem and the soil while a barometer and light sensor record local conditions. The trial tests whether the plant reading adds warning time before a measured weather change.
 
-[Project page](https://oasisagritech.org/products/phytosense/) · [Orchard study](https://oasisagritech.org/studies/orchard-plant-signals/)
+[Project page](https://oasisagritech.org/products/stemvolt/) · [Orchard study](https://oasisagritech.org/studies/orchard-plant-signals/)
 
 ## Measurement and evidence
 
@@ -57,7 +57,7 @@ Decouple each board locally with 100 nF and 10 µF. In saline conditions use sea
 
 ## Offline acquisition
 
-Use the Arduino IDE with **esp32 by Espressif Systems 3.x**, board ESP32S3 Dev Module, and install RTClib with its Adafruit BusIO dependency, Adafruit BME280 Library and Adafruit Unified Sensor. Wire the named GPIOs and format the card FAT32. Open `firmware/phytosense/phytosense.ino` and upload. Use 115200 baud on USB. During the first eight seconds after reset send the current UTC Unix time in seconds with newline from a synchronized local computer. On later starts the backup clock supplies UTC. A fresh numbered CSV file opens each boot. The first column is UTC milliseconds anchored to a clock tick and advanced with the monotonic timer. Compare against the same offline master before and after each deployment. Store node ID, run filename, plot, plant and clock offsets together. Join other kits by corrected UTC and plant ID. Read the SD card on a local computer. No Wi-Fi setup, account or subscription is needed.
+Use the Arduino IDE with **esp32 by Espressif Systems 3.x**, board ESP32S3 Dev Module, and install RTClib with its Adafruit BusIO dependency, Adafruit BME280 Library and Adafruit Unified Sensor. Wire the named GPIOs and format the card FAT32. Open `firmware/stemvolt/stemvolt.ino` and upload. Use 115200 baud on USB. During the first eight seconds after reset send the current UTC Unix time in seconds with newline from a synchronized local computer. On later starts the backup clock supplies UTC. A fresh numbered CSV file opens each boot. The first column is UTC milliseconds anchored to a clock tick and advanced with the monotonic timer. Compare against the same offline master before and after each deployment. Store node ID, run filename, plot, plant and clock offsets together. Join other kits by corrected UTC and plant ID. Read the SD card on a local computer. No Wi-Fi setup, account or subscription is needed.
 
 Write 25 rows per second. Each row averages ten conversions taken 2 ms apart, which spans one 20 ms mains period and cancels 50 Hz pickup. The latest 1 s environmental reading repeats on each row. Compare actual timestamps for missed slots. Convert ADC differential full scale using 2×Vref and divide by INA gain 6. Remove measured offset in analysis. Calibrate the relative-light channel against PAR over the field range before reporting photon flux.
 
@@ -99,3 +99,7 @@ The first draft took one conversion every 20 ms, so 50 Hz mains pickup left by t
 ## License
 
 Software: MIT (`LICENSE`). Hardware design: CERN-OHL-P-2.0 (`LICENSE-HARDWARE.txt`). Documentation and data: CC BY 4.0 (`LICENSE-DOCS.txt`).
+
+## 3D-printable parts
+
+OpenSCAD source and STL files are in [`hardware/3d/`](hardware/3d/). [Turn them in 3D](https://oasisagritech.org/designs/stemvolt/). CAD only: not yet sliced, printed or fit-checked.

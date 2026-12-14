@@ -1,4 +1,4 @@
-"""Filter and sampling arithmetic for the Phytosense stem-soil channel."""
+"""Filter and sampling arithmetic for the StemVolt stem-soil channel."""
 import math
 
 
