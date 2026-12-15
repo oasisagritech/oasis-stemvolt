@@ -1,8 +1,9 @@
 # StemVolt · Stem Bio-Potential Node with Weather Reference
 
-Crops & Water · Plant Bio-Signals & Physiology · Concept
+**Software prototype (TRL 3)** · Averaged stem voltage logger. [Synthetic checks and limits](SOFTWARE-EVIDENCE.md). Hardware and field performance remain unverified.
 
-Stage: Concept (TRL 2). Literature basis, parts list and test protocol published; next milestone is a bench build.
+Crops & Water · Plant Bio-Signals & Physiology
+
 
 Two electrodes record voltage between a stem and the soil while a barometer and light sensor record local conditions. The trial tests whether the plant reading adds warning time before a measured weather change.
 
@@ -97,7 +98,7 @@ The first draft took one conversion every 20 ms, so 50 Hz mains pickup left by t
 3. Chatterjee SK, Das S, Maharatna K, Masi E, Santopolo L, Mancuso S, Vitaletti A (2015). Exploring strategies for classification of external stimuli using statistical features of the plant electrical response. *Journal of The Royal Society Interface*. https://doi.org/10.1098/rsif.2014.1225
 
 ## Cite
-Haddad H. (2026). StemVolt v0.1.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25200723
+Haddad H. (2026). StemVolt v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25200723
 
 ## License
 

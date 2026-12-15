@@ -1,0 +1,28 @@
+$ python -m pytest -p no:cacheprovider -q -rA
+
+......                                                                   [100%]
+=================================== PASSES ====================================
+__________________________ test_sketches_type_check ___________________________
+---------------------------- Captured stdout call -----------------------------
+stemvolt.ino OK
+_________________________________ test_replay _________________________________
+---------------------------- Captured stdout call -----------------------------
+run.cpp
+
+stemvolt: 5 synthetic CSV rows verified from setup() and loop()
+
+=========================== short test summary info ===========================
+PASSED sim/test_firmware.py::test_sketches_type_check
+PASSED sim/test_model.py::test_mains_cancelled
+PASSED sim/test_model.py::test_slow_signal_kept
+PASSED sim/test_model.py::test_filter_attenuates_50_hz_by_25_db
+PASSED sim/test_model.py::test_light_load
+PASSED sim/test_replay.py::test_replay
+6 passed in 6.69s
+
+$ python sim/host/replay.py ../../evidence/stemvolt
+
+run.cpp
+stemvolt: 5 synthetic CSV rows verified from setup() and loop()
+
+Result: 6 passed
