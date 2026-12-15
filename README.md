@@ -1,9 +1,10 @@
 # StemVolt · Stem Bio-Potential Node with Weather Reference
 
-**Software prototype (TRL 3)** · Averaged stem voltage logger. [Synthetic checks and limits](SOFTWARE-EVIDENCE.md). Hardware and field performance remain unverified.
+**Concept (TRL 2)** · Averaged stem voltage logger: software checked on synthetic data only ([checks and limits](SOFTWARE-EVIDENCE.md)). No physical build, real data or field trial yet.
 
-Crops & Water · Plant Bio-Signals & Physiology
+Crops & Water · Plant Bio-Signals & Physiology · Concept
 
+Stage: Concept (TRL 2). Literature basis, parts list and test protocol published; next milestone is a bench build.
 
 Two electrodes record voltage between a stem and the soil while a barometer and light sensor record local conditions. The trial tests whether the plant reading adds warning time before a measured weather change.
 

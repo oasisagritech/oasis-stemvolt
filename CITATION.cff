@@ -3,11 +3,11 @@ cff-version: 1.2.0
 message: If you use this work, please cite it as below.
 type: software
 title: 'StemVolt: stem-to-soil bio-potential logging with a weather reference'
-abstract: StemVolt software prototype for averaged stem voltage logger. The host exercised 50 differential
-  conversions in five averaged rows, verifying polarity, gain calculation and environmental fields. The
-  desktop build runs the actual setup and loop functions with synthetic peripheral responses and a virtual
-  clock. Hardware throughput, analog behavior and board toolchain compatibility remain unverified. Physical
-  calibration and field validation are pending.
+abstract: 'Two surface electrodes, an instrumentation amplifier and a 24-bit converter record the voltage
+  between a stem and the soil beside barometric pressure and light, with a parts list, starter firmware
+  and a protocol that tests the plant signal against pressure alone. Concept: nothing has been built or
+  measured.
+  Version 0.2.0 adds published software checks on synthetic data (SOFTWARE-EVIDENCE.md); the stage is still concept.'
 authors:
 - given-names: Hicham
   family-names: Haddad
