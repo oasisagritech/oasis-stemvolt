@@ -1,0 +1,42 @@
+{
+  "box-base": {
+    "volume": 60366.3,
+    "bed_area": 10067.3,
+    "overhang": 224.8,
+    "size": [
+      129.8,
+      94.8,
+      34.4
+    ]
+  },
+  "box-lid": {
+    "volume": 25880.5,
+    "bed_area": 10041.0,
+    "overhang": 0.0,
+    "size": [
+      129.8,
+      94.8,
+      5.35
+    ]
+  },
+  "stem-cup": {
+    "volume": 1712.7,
+    "bed_area": 407.4,
+    "overhang": 8.8,
+    "size": [
+      40.0,
+      18.0,
+      9.0
+    ]
+  },
+  "soil-sleeve": {
+    "volume": 16767.5,
+    "bed_area": 202.8,
+    "overhang": 672.2,
+    "size": [
+      30.0,
+      30.0,
+      73.0
+    ]
+  }
+}
