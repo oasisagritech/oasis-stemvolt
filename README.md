@@ -83,7 +83,7 @@ Dry gel, injury from needles, soil moisture, electrode chloride concentration, p
 
 - `BOM.csv`: parts with planning prices in USD
 - `hardware/wiring.md`: connections
-- `firmware/`: starter sketches, type-checked only, never run on hardware
+- `firmware/`: starter sketches, compiled on GitHub at every change; never run on hardware
 - `protocol/validation.md`: bench and field tests, with pass criteria
 - `sim/`: arithmetic model checks and a firmware type check (`python -m pytest -q sim`)
 - `sample_data/schema.csv`: column header only; no observations exist
