@@ -70,11 +70,11 @@ module soil_sleeve() {              // protects the buried gel bridge, open at t
   }
 }
 
-if (part == "box-base") logger_base();
-if (part == "box-lid") logger_lid();
-if (part == "stem-cup") stem_cup();
-if (part == "soil-sleeve") soil_sleeve();
-if (part == "all") {
+mat_scale() if (part == "box-base") logger_base();
+mat_scale() if (part == "box-lid") logger_lid();
+mat_scale() if (part == "stem-cup") stem_cup();
+mat_scale() if (part == "soil-sleeve") soil_sleeve();
+mat_scale() if (part == "all") {
   translate([0, 0, 0]) logger_base();
   translate([0, 95, 0]) logger_lid();
   translate([160, 20, 0]) stem_cup();
