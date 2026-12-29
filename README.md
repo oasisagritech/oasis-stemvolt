@@ -99,7 +99,7 @@ The first draft took one conversion every 20 ms, so 50 Hz mains pickup left by t
 3. Chatterjee SK, Das S, Maharatna K, Masi E, Santopolo L, Mancuso S, Vitaletti A (2015). Exploring strategies for classification of external stimuli using statistical features of the plant electrical response. *Journal of The Royal Society Interface*. https://doi.org/10.1098/rsif.2014.1225
 
 ## Cite
-Haddad H. (2026). StemVolt v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25200723
+Haddad H. (2026). StemVolt v0.3.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25200723
 
 ## Use of AI
 

@@ -6,14 +6,14 @@ title: 'StemVolt: stem-to-soil bio-potential logging with a weather reference'
 abstract: 'Two surface electrodes, an instrumentation amplifier and a 24-bit converter record the voltage
   between a stem and the soil beside barometric pressure and light, with a parts list, starter firmware
   and a protocol that tests the plant signal against pressure alone. Concept: nothing has been built or
-  measured.
-  Version 0.2.0 adds published software checks on synthetic data (SOFTWARE-EVIDENCE.md); the stage is still concept.'
+  measured. Version 0.2.0 adds published software checks on synthetic data (SOFTWARE-EVIDENCE.md); the
+  stage is still concept.'
 authors:
 - given-names: Hicham
   family-names: Haddad
   affiliation: Oasis Agritech
   orcid: https://orcid.org/0009-0006-3958-1190
-version: 0.2.0
+version: 0.3.0
 license: MIT
 repository-code: https://github.com/oasisagritech/oasis-stemvolt
 url: https://oasisagritech.org/products/stemvolt/
